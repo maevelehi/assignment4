@@ -1,0 +1,401 @@
+@font-face {
+  font-family: "paragraph";
+  src: url("./fonts/montserrat/Montserrat-Regular.otf");
+}
+
+@font-face {
+  font-family: "hero";
+  src: url("./fonts/Moving.ttf");
+}
+
+@font-face {
+  font-family: "header";
+  src: url("./fonts/Moglan_DEMO.ttf");
+}
+
+.container {
+  display: grid;
+  grid-template-rows: 0.25fr 1fr 0.5fr 4fr 0.25fr;
+  grid-template-columns: 1fr 1fr 1fr 1fr 2fr;
+}
+
+header {
+  font-family: "paragraph", serif;
+  font-size: 15pt;
+  grid-row: 1 / span 1;
+  grid-column: 1 / span 5;
+  display: grid;
+  grid-template-rows: 50% 50%;
+  grid-template-columns: 17fr 17fr 17fr 17fr 32fr;
+}
+
+#right-column {
+  grid-row: 1 / span 1;
+  grid-column: 2 / span 4;
+  align-items: center;
+  gap: 40px;
+  display: flex;
+}
+
+.logo {
+  width: 40%;
+}
+
+.logo img {
+  width: 40%;
+  padding: 0px;
+}
+
+.login-button input {
+  font-family: "paragraph", serif;
+  font-size: 20pt;
+  width: auto;
+  margin: 0px;
+  padding: 10px 12px;
+}
+
+#left-column {
+  grid-row: 2 / span 1;
+  grid-column: 2 / span 5;
+  align-items: center;
+  display: flex;
+}
+
+.icon-left {
+  width: 50%;
+}
+
+.icon-left img {
+  width: 40%;
+}
+
+.nav-links {
+  flex-grow: 1;
+}
+
+.nav-links ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+  gap: 10px;
+}
+
+.hero {
+  position: relative;
+  grid-row: 2 / span 1;
+  grid-column: 1 / span 5;
+}
+
+.hero:before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+
+  display: block;
+  background-image: url("./png/hero-pic.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100%;
+  width: 100%;
+
+  filter: opacity(10%);
+}
+
+.hero h1 {
+  font-size: 55pt;
+  position: absolute;
+  top: 20%;
+  z-index: 1;
+  text-align: left;
+}
+
+#feature {
+  background-color: #dcdcd8;
+  grid-row: 3 / span 1;
+  grid-column: 1 / span 5;
+}
+
+aside {
+  text-align: center;
+}
+
+aside h2 {
+  font-family: "header", sans-serif;
+  font-size: 35pt;
+  margin: 0px;
+}
+
+aside p {
+  font-family: "paragraph", serif;
+  font-size: 15pt;
+}
+
+.icon img {
+  width: 15%;
+  display: none;
+}
+.content {
+  grid-row: 4 / span 1;
+  grid-column: 1 / span 5;
+}
+
+.content-header p {
+  text-align: right;
+}
+
+.content p {
+  font-family: "paragraph", serif;
+  font-size: 20pt;
+}
+
+.content h4 {
+  font-family: "header", sans-serif;
+  font-size: 30pt;
+}
+
+.content-row {
+  display: flex;
+  gap: 20%;
+}
+.content-row img {
+  width: 17%;
+}
+
+#left-side > div {
+  border-bottom: 1px solid gray;
+  padding-bottom: 20px;
+}
+
+figure img {
+  width: 100%;
+}
+
+.container > footer {
+  grid-row: 5 / span 1;
+  grid-column: 1 / span 5;
+}
+
+figcaption {
+  font-family: "paragraph", serif;
+  font-size: 20pt;
+}
+
+footer {
+  font-family: "paragraph", serif;
+  font-size: 20pt;
+}
+
+@media (min-width: 701px) and (max-width: 1280px) {
+  .container {
+    display: grid;
+    grid-template-rows: 0.25fr 1fr 1fr 4fr 0.25fr;
+    grid-template-columns:
+      minmax(100px, 10fr)
+      minmax(100px, 39fr)
+      minmax(50px, 17fr)
+      minmax(50px, 17fr)
+      minmax(50px, 17fr);
+    /* grid-template-columns: 10fr 39fr 17fr 17fr 17fr; */
+  }
+
+  #left-column {
+    align-items: center;
+    grid-row: 1 / span 1;
+    grid-column: 1 / span 3;
+    gap: 15px;
+  }
+
+  .icon-left {
+    margin-left: 50px;
+    width: 50%;
+  }
+
+  .icon-left img {
+    padding: 10px;
+    width: 50%;
+    margin: 45%;
+    float: right;
+  }
+
+  .nav-links ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    gap: 10px;
+    flex-shrink: 1;
+  }
+
+  .nav-links a {
+    font-size: 15pt;
+  }
+
+  #right-column {
+    grid-row: 1 / span 1;
+    grid-column: 4 / span 2;
+    align-items: center;
+  }
+
+  .logo img {
+    top: 10%;
+    width: 70%;
+    margin-top: 20%;
+    padding: 0px;
+  }
+
+  .login-button input {
+    font-family: "paragraph", serif;
+    font-size: 20pt;
+    width: auto;
+    margin: 0px;
+    padding: 10px 12px;
+  }
+
+  .hero h1 {
+    font-size: 80pt;
+    position: absolute;
+    top: 20%;
+    z-index: 1;
+    text-align: left;
+  }
+
+  #feature {
+    grid-row: 3 / span 1;
+    grid-column: 1 / span 5;
+  }
+
+  /* .icon {
+    height: 30%;
+  } */
+  .icon img {
+    width: 16%;
+    display: initial;
+  }
+
+  aside h2 {
+    font-size: 55pt;
+    margin: 0px;
+  }
+
+  aside p {
+    font-family: "paragraph", serif;
+    font-size: 25pt;
+  }
+
+  .content {
+    grid-row: 4 / span 1;
+    grid-column: 2 / span 3;
+  }
+}
+
+@media (min-width: 1281px) and (max-width: 1600px) {
+  .container {
+    display: grid;
+    grid-template-rows: 0.25fr 1.5fr 0.5fr 3fr 0.25fr;
+    grid-template-columns: 10fr 39fr 10fr 21fr 10fr 10fr;
+  }
+
+  #left-column {
+    align-items: center;
+    grid-row: 1 / span 1;
+    grid-column: 1 / span 2;
+    gap: 15px;
+  }
+
+  .icon-left {
+    margin-top: 30px;
+    margin-left: 50px;
+    width: 50%;
+  }
+
+  .icon-left img {
+    width: 90%;
+    padding: 10px;
+    margin: 40px;
+    float: right;
+  }
+
+  .nav-links {
+    font-size: 20pt;
+  }
+
+  #right-column {
+    grid-row: 1 / span 1;
+    grid-column: 5 / span 2;
+    align-items: center;
+  }
+
+  .logo img {
+    top: 10%;
+    width: 80%;
+    margin-top: 20%;
+    padding: 0px;
+  }
+
+  .login-button input {
+    font-family: "paragraph", serif;
+    font-size: 20pt;
+    width: auto;
+    margin: 0px;
+    padding: 10px 12px;
+  }
+
+  .hero {
+    grid-row: 2 / span 1;
+    grid-column: 1 / span 6;
+  }
+
+  .hero h1 {
+    font-size: 100pt;
+    position: absolute;
+    top: 20%;
+    z-index: 1;
+    text-align: left;
+  }
+
+  #feature {
+    grid-row: 3 / span 1;
+    grid-column: 1 / span 6;
+    display: grid;
+    grid-template-columns: 7fr 3fr;
+    gap: 30px;
+  }
+
+  .icon {
+    grid-column: 1 / span 1;
+    align-items: center;
+    border-right: 1px solid black;
+  }
+
+  .icon img {
+    width: 16%;
+    display: initial;
+  }
+
+  aside {
+    text-align: left;
+  }
+
+  aside p {
+    grid-column: 2 / span 1;
+    text-align: left;
+  }
+
+  .content {
+    grid-row: 4 / span 1;
+    grid-column: 1 / span 6;
+    display: grid;
+    grid-template-columns: 5fr 5fr;
+    gap: 40px;
+  }
+
+  #left-side {
+    grid-column: 1 / span 1;
+  }
+
+  #right-side {
+    grid-column: 2 / span 1;
+  }
+}
